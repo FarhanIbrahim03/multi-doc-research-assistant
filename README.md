@@ -1,0 +1,36 @@
+# 🧠 Multi-Document Research Assistant
+
+A **Retrieval-Augmented Generation (RAG)**-powered research assistant that helps you analyze and query multiple PDFs intelligently.  
+Built using **LangChain**, **FAISS**, and **Gemini 2.0 Flash**.
+
+---
+
+## 🚀 Features
+- 📂 Upload and process multiple PDF documents  
+- 🧩 Build a FAISS vector database for semantic search  
+- 💬 Ask research questions in natural language  
+- 🧠 Maintains **conversation memory** for contextual follow-ups  
+- ⚡ Powered by **Gemini 2.0 Flash** for fast, intelligent responses  
+
+---
+
+## 🧰 Tech Stack
+- **Python 3.10+**
+- **Streamlit** – Frontend UI  
+- **LangChain** + **FAISS** – Document retrieval  
+- **Google Generative AI (Gemini 2.0 Flash)** – LLM inference  
+- **Sentence Transformers** – Text embeddings  
+
+---
+
+## ⚙️ Setup Instructions
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/FarhanIbrahim03/multi-doc-research-assistant.git
+cd multi-doc-research-assistant
+
+### 2️⃣ Create a virtual environment
+python -m venv .venv
+source .venv/bin/activate   # (Mac/Linux)
+.venv\Scripts\activate      # (Windows)
