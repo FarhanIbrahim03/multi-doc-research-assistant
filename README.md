@@ -53,3 +53,9 @@ GOOGLE_API_KEY=your_google_api_key_here
 ```bash
 streamlit run app.py
 ```
+🖼️ App Preview
+<img width="2437" height="1464" alt="image" src="https://github.com/user-attachments/assets/4530f951-fad7-4411-b592-511d44f85da7" />
+
+👨‍💻 Author
+**Farhan M**  
+🔗 [LinkedIn](https://www.linkedin.com/in/farhan-m03/) &nbsp;|&nbsp; 🐙 [GitHub](https://github.com/FarhanIbrahim03)
