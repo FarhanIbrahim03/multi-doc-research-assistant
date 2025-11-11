@@ -25,12 +25,31 @@ Built using **LangChain**, **FAISS**, and **Gemini 2.0 Flash**.
 
 ## ⚙️ Setup Instructions
 
-### 1️⃣ Clone the repository
+1️⃣ Clone the repository
 ```bash
 git clone https://github.com/FarhanIbrahim03/multi-doc-research-assistant.git
 cd multi-doc-research-assistant
+```
 
-### 2️⃣ Create a virtual environment
+2️⃣ Create a virtual environment
+```bash
 python -m venv .venv
 source .venv/bin/activate   # (Mac/Linux)
 .venv\Scripts\activate      # (Windows)
+```
+
+3️⃣ Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
+4️⃣ Add your environment variables
+```bash
+Create a file named .env in the root directory:
+GOOGLE_API_KEY=your_google_api_key_here
+```
+
+5️⃣ Run the app
+```bash
+streamlit run app.py
+```
